@@ -11,4 +11,4 @@ response = requests.get("https://api.github.com/user/repos", headers=headers)
 response.raise_for_status()
 
 for repo in response.json():
-    print(repo["full_name"])
+    print(repo["vikram"])
